@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingPro.Api", "BookingPro.Api\BookingPro.Api.csproj", "{373160FC-B6F4-4CD5-855B-33878BD27753}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingPro.Core", "BookingPro.Core\BookingPro.Core.csproj", "{BAE4F42B-6754-47BB-8F76-854E791D0E85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingPro.Infrastructure", "BookingPro.Infrastructure\BookingPro.Infrastructure.csproj", "{87E2AD0F-555A-486E-906E-559579AB338F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Debug|x64.Build.0 = Debug|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Debug|x86.Build.0 = Debug|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Release|Any CPU.Build.0 = Release|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Release|x64.ActiveCfg = Release|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Release|x64.Build.0 = Release|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Release|x86.ActiveCfg = Release|Any CPU
+		{373160FC-B6F4-4CD5-855B-33878BD27753}.Release|x86.Build.0 = Release|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Debug|x64.Build.0 = Debug|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Debug|x86.Build.0 = Debug|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Release|x64.ActiveCfg = Release|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Release|x64.Build.0 = Release|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Release|x86.ActiveCfg = Release|Any CPU
+		{BAE4F42B-6754-47BB-8F76-854E791D0E85}.Release|x86.Build.0 = Release|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Debug|x64.Build.0 = Debug|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Debug|x86.Build.0 = Debug|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Release|x64.ActiveCfg = Release|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Release|x64.Build.0 = Release|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Release|x86.ActiveCfg = Release|Any CPU
+		{87E2AD0F-555A-486E-906E-559579AB338F}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

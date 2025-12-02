@@ -1,0 +1,11 @@
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\bin\Debug\net9.0\BookingPro.Core.deps.json
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\bin\Debug\net9.0\BookingPro.Core.dll
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\bin\Debug\net9.0\BookingPro.Core.pdb
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\BookingPro.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\BookingPro.Core.AssemblyInfoInputs.cache
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\BookingPro.Core.AssemblyInfo.cs
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\BookingPro.Core.csproj.CoreCompileInputs.cache
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\BookingPro.Core.dll
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\refint\BookingPro.Core.dll
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\BookingPro.Core.pdb
+C:\Users\mohammad\Desktop\BookingPro\BookingPro.Core\obj\Debug\net9.0\ref\BookingPro.Core.dll

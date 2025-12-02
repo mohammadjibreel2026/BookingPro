@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mohammad\\Desktop\\BookingPro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE4F42B-6754-47BB-8F76-854E791D0E85}|BookingPro.Core\\BookingPro.Core.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.core\\bookingpro.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BAE4F42B-6754-47BB-8F76-854E791D0E85}|BookingPro.Core\\BookingPro.Core.csproj|solutionrelative:bookingpro.core\\bookingpro.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87E2AD0F-555A-486E-906E-559579AB338F}|BookingPro.Infrastructure\\BookingPro.Infrastructure.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.infrastructure\\bookingpro.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{87E2AD0F-555A-486E-906E-559579AB338F}|BookingPro.Infrastructure\\BookingPro.Infrastructure.csproj|solutionrelative:bookingpro.infrastructure\\bookingpro.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|solutionrelative:bookingpro.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.api\\bookingpro.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|solutionrelative:bookingpro.api\\bookingpro.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|solutionrelative:bookingpro.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.api\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|solutionrelative:bookingpro.api\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|c:\\users\\mohammad\\desktop\\bookingpro\\bookingpro.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{373160FC-B6F4-4CD5-855B-33878BD27753}|BookingPro.Api\\BookingPro.Api.csproj|solutionrelative:bookingpro.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingPro.Core",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Core\\BookingPro.Core.csproj",
+              "RelativeDocumentMoniker": "BookingPro.Core\\BookingPro.Core.csproj",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Core\\BookingPro.Core.csproj",
+              "RelativeToolTip": "BookingPro.Core\\BookingPro.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T17:40:26.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingPro.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Infrastructure\\BookingPro.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "BookingPro.Infrastructure\\BookingPro.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Infrastructure\\BookingPro.Infrastructure.csproj",
+              "RelativeToolTip": "BookingPro.Infrastructure\\BookingPro.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T17:39:13.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BookingPro.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BookingPro.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T17:34:30.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingPro.Api",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\BookingPro.Api.csproj",
+              "RelativeDocumentMoniker": "BookingPro.Api\\BookingPro.Api.csproj",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\BookingPro.Api.csproj",
+              "RelativeToolTip": "BookingPro.Api\\BookingPro.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T17:34:26.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "BookingPro.Api\\Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "BookingPro.Api\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T17:34:24.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "BookingPro.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\appsettings.json",
+              "RelativeToolTip": "BookingPro.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T17:34:23.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BookingPro.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\mohammad\\Desktop\\BookingPro\\BookingPro.Api\\Program.cs",
+              "RelativeToolTip": "BookingPro.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T17:18:33.169Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
